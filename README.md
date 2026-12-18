@@ -106,6 +106,15 @@ The newest of 285 more prompts, each linking to the creator's post with the vide
 
 Some creators shared only part of their prompt, or only described the result in their post; those files say so.
 
+## Growing an AI Product
+
+Built by the same team behind Skillry: **[BizPeel](https://bizpeel.com/?utm_source=github_opus&utm_medium=readme&utm_campaign=bizpeel_30d)** tracks verified revenue, traffic sources and growth playbooks for 900+ profitable indie & AI products — plus **1 free MIT Skill packing 9 live-data growth playbooks** for Claude Code, Codex and Cursor.
+
+- **[CreativeClaw ($328.6K / 30d)](https://bizpeel.com/project/creativeclaw?utm_source=github_opus&utm_medium=readme&utm_campaign=bizpeel_30d)** — How an AI media assistant scaled past $300K monthly revenue
+- **[Gomotion AI ($74.7K / 30d)](https://bizpeel.com/project/iker?utm_source=github_opus&utm_medium=readme&utm_campaign=bizpeel_30d)** — How a prompt-to-motion video app hit $56.4K MRR
+- **[AnyAPI ($53.1K / 30d)](https://bizpeel.com/project/anyapi-labs-inc?utm_source=github_opus&utm_medium=readme&utm_campaign=bizpeel_30d)** — How a unified data API marketplace grew to $53K/mo
+- **[Free Growth & SEO Suite (Skillry × BizPeel)](https://skillry.dev/bizpeel?utm_source=github_opus&utm_medium=readme&utm_campaign=bizpeel_30d)** — 1 free Skill with 9 live-data playbooks for market opportunity, SEO audit, competitor teardown and AI visibility right in your terminal
+
 ## Credits
 
 Every video and prompt belongs to its creator, linked from each entry. Previews are short clips hosted for this list. If you are a creator and want an entry changed or removed, open an issue.
