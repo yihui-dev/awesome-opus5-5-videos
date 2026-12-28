@@ -1,28 +1,28 @@
 <p align="center">
   <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=hero_banner">
-    <img src="assets/skillry-xmas-opus-hero.png" alt="Skillry Christmas Sale — 50% Off 920+ Agent Skills and 35+ AI Models" width="100%">
+    <img src="assets/skillry-xmas-opus-hero.png" alt="Skillry Christmas Sale — 50% Off 1,000+ Agent Skills and 35+ AI Models" width="100%">
   </a>
 </p>
 
 <p align="center">
   <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=hero_cta"><img src="assets/cta-claim-en.png" alt="Claim 50% Off — Lifetime $124.50" height="46"></a>
   &nbsp;
-  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-free-en.png" alt="Try 87 Free MIT Skills" height="46"></a>
+  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-free-en.png" alt="Try 53 Free MIT Skills" height="46"></a>
   &nbsp;
-  <a href="https://skillry.dev/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-video-en.png" alt="Browse Video Skills (920+)" height="46"></a>
+  <a href="https://skillry.dev/skills/output/video?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-video-en.png" alt="Browse Video Skills (1,000+)" height="46"></a>
 </p>
 
-> **Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed)** — Ends **Jan 3 at 11:59 PM PT** (Jan 4 at 16:00 Beijing Time) · Stop copy-pasting fragile prompts and install **920+ production Agent Skills** for Claude Code, Codex & Cursor
+> **Christmas Sale · 50% Off Auto-Applied at Checkout (No Code Needed)** — Ends **Jan 3 at 11:59 PM PT** (Jan 4 at 16:00 Beijing Time) · Stop copy-pasting fragile prompts and install **1,000+ production Agent Skills** for Claude Code, Codex & Cursor
 
 | Plan | Christmas Price | What You Unlock | Action |
 | --- | --- | --- | --- |
-| **Founding Lifetime** `BEST VALUE` | **`$124.50` once** ~~`$249`~~ | All **920+ Pro Skills** + every future Pro release + **3,000 permanent AI credits** (never expire) | [**Claim 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
-| **Pro + AI Monthly** `50% OFF` | **`$9.95` first month** ~~`$19.90/mo`~~ | Full **920+ Skills** library + **500 AI credits/mo** across 35+ AI video & image models | [**Start for $9.95 →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
-| **Pro Skills Only** `50% OFF` | **`$39.50` first year** ~~`$79/yr`~~ | Full **920+ Skills** library with annual updates | [**Get Annual 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
-| **Free Open-Source Pack** `MIT` | **`$0`** | **87 Free MIT Skills** (24 CreatorMotion · 30 LaunchMotion · 10 Decks · 10 Sites) | [**Test Free Pack →**](https://skillry.dev/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=free_cta) |
+| **Founding Lifetime** `BEST VALUE` | **`$124.50` once** ~~`$249`~~ | All **1,000+ Pro Skills** + every future Pro release + **3,000 permanent AI credits** (never expire) | [**Claim 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
+| **Pro + AI Monthly** `50% OFF` | **`$9.95` first month** ~~`$19.90/mo`~~ | Full **1,000+ Skills** library + **500 AI credits/mo** across 35+ AI video & image models | [**Start for $9.95 →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
+| **Pro Skills Only** `50% OFF` | **`$39.50` first year** ~~`$79/yr`~~ | Full **1,000+ Skills** library with annual updates | [**Get Annual 50% Off →**](https://skillry.dev/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=hero_cta) |
+| **Free Open-Source Pack** `MIT` | **`$0`** | **53 Free MIT Skills** (20 Skillry Motion · 10 Decks · 10 Sites · 11 Images) | [**Test Free Pack →**](https://skillry.dev/skills?free=true&utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos_xmas2026&utm_content=free_cta) |
 
 ```bash
-# Install 87 free MIT Skills in 1 command to test first
+# Install 53 free MIT Skills in 1 command to test first
 npx skills add yihui-dev/skillry-skills
 ```
 
@@ -151,13 +151,13 @@ Some creators shared only part of their prompt, or only described the result in 
 <p align="center">
   <a href="https://skillry.dev/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=bottom_banner"><img src="assets/cta-claim-en.png" alt="Claim 50% Off — Lifetime $124.50" height="46"></a>
   &nbsp;
-  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-free-en.png" alt="Try 87 Free MIT Skills" height="46"></a>
+  <a href="https://skillry.dev/skills?free=true&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-opus5-5-videos_xmas2026&amp;utm_content=free_cta"><img src="assets/cta-free-en.png" alt="Try 53 Free MIT Skills" height="46"></a>
 </p>
 
-**Skip trial-and-error prompting** — lock in **Founding Lifetime for `$124.50` once** (was ~~`$249`~~, includes all **920+ Skills** + **3,000 permanent AI credits**) or **Pro + AI Monthly for `$9.95` first month** (was ~~`$19.90/mo`~~) before **Jan 3 at 11:59 PM PT** (50% off auto-applied at checkout)
+**Skip trial-and-error prompting** — lock in **Founding Lifetime for `$124.50` once** (was ~~`$249`~~, includes all **1,000+ Skills** + **3,000 permanent AI credits**) or **Pro + AI Monthly for `$9.95` first month** (was ~~`$19.90/mo`~~) before **Jan 3 at 11:59 PM PT** (50% off auto-applied at checkout)
 
 ```bash
-# Or install the 87 free MIT starter Skills first
+# Or install the 53 free MIT starter Skills first
 npx skills add yihui-dev/skillry-skills
 ```
 
