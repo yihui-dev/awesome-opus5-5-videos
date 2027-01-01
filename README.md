@@ -111,3 +111,5 @@ Some creators shared only part of their prompt, or only described the result in 
 Every video and prompt belongs to its creator, linked from each entry. Previews are short clips hosted for this list. If you are a creator and want an entry changed or removed, open an issue.
 
 Browse the full collection with original and remake side by side at **[skillry.dev/ai-videos/opus-5-5](https://skillry.dev/ai-videos/opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-opus5-5-videos)**.
+
+- [Video Downloader Bundle](https://neocortexai.in/video-downloader-bundle) - Privacy-first Chrome extension to download videos from Instagram, Reddit, Pinterest, and X locally in your browser.
